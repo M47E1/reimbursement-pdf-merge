@@ -1,0 +1,7 @@
+interface:
+  display_name: "报销文件 PDF 整合"
+  short_description: "按报销打印习惯整合发票、行程单和水单"
+  default_prompt: "Use $reimbursement-pdf-merge to merge reimbursement files into print-ready PDFs."
+
+policy:
+  allow_implicit_invocation: true
