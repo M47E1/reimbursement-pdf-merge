@@ -23,14 +23,19 @@ Use this skill for reimbursement print PDFs where visual layout matters.
 ## Current Layout Rules
 
 - Use portrait A4.
-- Keep `cover.pdf` as page 1.
-- Place all invoice pages before all itinerary pages.
+- Keep `cover.pdf` as page 1, always.
+- Exclude Excel and all other spreadsheet files from the merged PDF.
+- Place all invoice pages before all itinerary pages. Start itineraries on a new page only after every invoice has been placed.
 - Make all invoice red-frame widths visually equal across the whole bundle.
-- Put up to two invoices per A4 page, arranged vertically.
+- Put up to two invoices per A4 page, arranged vertically. Scale from the red invoice border and leave the full red frame visible.
 - Start itinerary-only pages after invoice pages; put up to two itinerary sheets per A4 page, arranged vertically.
-- Crop only useless lower blank/footer areas from itineraries. Preserve headers, QR codes, dates, tables, route rows, totals, and amounts.
-- Preserve full hotel statements, highway/toll screenshots, and payment screenshots. Do not crop, split, or truncate screenshots.
+- Crop only useless lower blank/footer areas from itineraries. Preserve headers, detail rows, QR codes, dates, tables, route rows, totals, and amounts.
+- Place hotel statements, highway/toll screenshots, and payment screenshots after all itineraries. Preserve each full source image: do not crop, split, or truncate it. Put an overly tall image alone on a page and scale it down to fit.
 - Add no title, filename, footer, page number, label, border, or explanatory text.
+
+## Project Default Precedence
+
+- These are the current project defaults. When the user corrects a layout rule, record the correction in this skill and make the newest instruction override any older conflicting guidance.
 
 ## Script Example
 
